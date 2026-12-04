@@ -2,10 +2,20 @@ import urllib.request
 import re
 
 FEED_URLS = [
-    "https://ical.sportsengine.com/v3/calendar/ical?team_ids=11f04b8f-c4b3-01f0-844b-aea6954eb597&v=1781572083799",
-    "https://ical.sportsengine.com/v3/calendar/ical?team_ids=11f1804e-a781-aee8-a8b5-e6d3c14ef05e&v=1786898294589",
-    "https://www.crusadersyouthhockey.org/team/221518/ical",
+    # Assabet 14U Major 2
+    "https://ical.sportsengine.com/v3/calendar/ical?team_ids=11f04b8f-c4b3-01f0-844b-aea6954eb597&v=1781572083799" , 
+    # 14U ABCC Girls
+    "https://ical.sportsengine.com/v3/calendar/ical?team_ids=11f1804e-a781-aee8-a8b5-e6d3c14ef05e&v=1786898294589" , 
+    # Crusaders 14U Black 
+    "https://www.crusadersyouthhockey.org/team/221518/ical" ,
+    # Northstars 2013 Barrows
     "https://ical-cdn.teamsnap.com/team_schedule/bb5d1b56-8f8f-4c39-9d46-7abcda97b881.ics",
+    # Stars 14U Premier 
+    "https://api.team-manager.gc.com/ics-calendar-documents/user/b2b01bd3-85cc-4eac-b74e-aa8db39f93fa.ics?teamId=10d65469-07fe-43af-995a-3844b0b0458a&token=9b4d15eca8bfcad7cfcf33220f7f9e0af9cf70dce7d7d6272d1a6ceb92d6a309", 
+    # Stars HS
+    "https://fathership.statstak.io/api/1.1/wf/user_calendar?user=1782766625883x267982816720408350&token=NMZzX1ggyaO03TDsySfFFnQ8VLYNrmtp7lEGkp8wZoQvnqrJeQpgRcnYMaOxAnJKigguZjIEtcqhJZCETxgSfyqR3X7KJPvsPxy3TLIpDrwp2QzNS1DjY9KSkqICC", 
+    # Adam Hockey
+    "https://accounts.crossbar.org/calendar/ical/77226?member=Adam&type=all",
 ]
 
 HEADER = "\r\n".join([
